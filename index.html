@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Engine Room — Best Defensive Midfielders in the World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pitch-900:#07120D;
+    --pitch-800:#0B1A13;
+    --pitch-700:#102A20;
+    --pitch-600:#163a2c;
+    --line:rgba(226,240,234,.13);
+    --gold:#EBC66A;
+    --gold-2:#F7E0A2;
+    --gold-deep:#9c7526;
+    --teal:#34E1C0;
+    --chalk:#F1F6F3;
+    --mist:#9EB4A9;
+    --shadow:0 18px 40px -18px rgba(0,0,0,.7);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:
+      radial-gradient(1200px 600px at 78% -8%, rgba(52,225,192,.06), transparent 60%),
+      radial-gradient(900px 500px at 10% 4%, rgba(235,198,106,.07), transparent 55%),
+      var(--pitch-900);
+    color:var(--chalk);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .hero{position:relative;padding:74px 0 46px;overflow:hidden}
+  .hero-lines{position:absolute;inset:0;pointer-events:none;opacity:.5}
+  .hero-lines::before{content:"";position:absolute;right:-90px;top:20px;width:340px;height:340px;border:2px solid var(--line);border-radius:50%}
+  .hero-lines::after{content:"";position:absolute;right:80px;top:-20px;height:420px;width:2px;background:var(--line)}
+  .ghost6{position:absolute;right:2%;top:-30px;font-family:'Oswald',sans-serif;font-weight:700;font-size:min(46vw,430px);line-height:.8;color:transparent;-webkit-text-stroke:2px rgba(235,198,106,.14);text-stroke:2px rgba(235,198,106,.14);user-select:none;pointer-events:none;z-index:0}
+  .hero-inner{position:relative;z-index:2;max-width:720px}
+  .eyebrow{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.32em;font-weight:600;font-size:.74rem;color:var(--gold);display:inline-flex;align-items:center;gap:12px;margin-bottom:22px}
+  .eyebrow::before{content:"";width:30px;height:2px;background:var(--gold)}
+  h1{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(3.1rem,10vw,6.2rem);line-height:.92;letter-spacing:-.5px;margin-bottom:20px}
+  h1 .accent{background:linear-gradient(180deg,var(--gold-2),var(--gold) 55%,var(--gold-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lede{font-size:clamp(1.05rem,2.4vw,1.32rem);color:var(--mist);max-width:560px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .chip{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:600;color:var(--chalk);border:1px solid var(--line);border-radius:999px;padding:8px 15px;background:rgba(255,255,255,.02)}
+  .chip b{color:var(--teal);font-weight:600}
+  .explain{padding:8px 0 12px}
+  .explain-head{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.8rem;color:var(--gold);font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+  .explain-head::after{content:"";flex:1;height:1px;background:var(--line)}
+  .explain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .ex-card{border:1px solid var(--line);border-radius:14px;padding:20px 20px 22px;background:linear-gradient(180deg,rgba(22,58,44,.35),rgba(11,26,19,.2))}
+  .ex-num{font-family:'Oswald',sans-serif;font-weight:700;color:var(--teal);font-size:1.1rem;letter-spacing:.05em}
+  .ex-card h3{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:1.15rem;margin:6px 0 8px;font-weight:600}
+  .ex-card p{color:var(--mist);font-size:.95rem}
+  .explain-note{margin-top:18px;color:var(--mist);font-size:.98rem;border-left:3px solid var(--gold);padding:4px 0 4px 16px}
+  .explain-note b{color:var(--chalk);font-weight:600}
+  .rank-head{padding:52px 0 6px}
+  .rank-head .eyebrow{margin-bottom:10px}
+  .rank-head h2{font-family:'Oswald',sans-serif;text-transform:uppercase;font-weight:700;font-size:clamp(1.9rem,5vw,2.9rem);line-height:1}
+  .rank-head p{color:var(--mist);margin-top:10px;max-width:560px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:20px;padding:28px 0 10px}
+  .card{position:relative;border-radius:18px;padding:2px;cursor:pointer;background:linear-gradient(160deg,rgba(235,198,106,.55),rgba(235,198,106,.08) 42%,rgba(22,58,44,.6));box-shadow:var(--shadow);text-align:left;color:inherit;font:inherit;display:block;width:100%;transition:transform .22s ease, box-shadow .22s ease;border:0}
+  .card-inner{position:relative;border-radius:16px;overflow:hidden;background:radial-gradient(120% 80% at 50% -10%, rgba(235,198,106,.16), transparent 55%),linear-gradient(180deg,#123326,#0b1c15 78%);padding:16px 16px 18px;height:100%}
+  .card:hover,.card:focus-visible{transform:translateY(-6px);box-shadow:0 26px 48px -20px rgba(0,0,0,.8);outline:none}
+  .card:focus-visible .card-inner{outline:2px solid var(--teal);outline-offset:-2px}
+  .card-inner::after{content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.16),transparent);transform:skewX(-18deg);transition:left .6s ease;pointer-events:none}
+  .card:hover .card-inner::after{left:130%}
+  .card-top{display:flex;justify-content:space-between;align-items:flex-start}
+  .rank{font-family:'Oswald',sans-serif;font-weight:700;font-size:1.05rem;color:var(--mist);letter-spacing:.02em}
+  .ovr{text-align:right;line-height:.9}
+  .ovr .num{font-family:'Oswald',sans-serif;font-weight:700;font-size:2.5rem;background:linear-gradient(180deg,var(--gold-2),var(--gold) 60%,var(--gold-deep));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .ovr .pos{font-family:'Oswald',sans-serif;font-weight:600;font-size:.72rem;letter-spacing:.22em;color:var(--gold);display:block;margin-top:-2px}
+  .mono{height:96px;margin:2px 0 8px;display:flex;align-items:center;justify-content:center;position:relative}
+  .mono span{font-family:'Oswald',sans-serif;font-weight:700;font-size:3.5rem;letter-spacing:.02em;color:rgba(241,246,243,.92);text-shadow:0 0 32px rgba(235,198,106,.35)}
+  .mono::before{content:"";position:absolute;width:112px;height:112px;border-radius:50%;background:radial-gradient(circle,rgba(52,225,192,.16),transparent 68%)}
+  .name{font-family:'Oswald',sans-serif;font-weight:700;text-transform:uppercase;font-size:1.5rem;line-height:1;letter-spacing:.01em}
+  .meta{color:var(--mist);font-size:.8rem;font-weight:500;margin-top:5px;letter-spacing:.03em}
+  .meta b{color:var(--gold);font-weight:600}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:5px 18px;margin:14px 0 12px;padding-top:12px;border-top:1px solid var(--line)}
+  .stat{display:flex;justify-content:space-between;align-items:baseline;font-size:.86rem}
+  .stat .k{font-family:'Oswald',sans-serif;letter-spacing:.14em;font-size:.7rem;color:var(--mist)}
+  .stat .v{font-weight:700;font-variant-numeric:tabular-nums}
+  .stat .v.hi{color:var(--teal)}
+  .tagline{font-size:.9rem;color:var(--chalk);font-style:italic;min-height:2.5em}
+  .readmore{margin-top:12px;font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:600;color:var(--gold);display:flex;align-items:center;gap:7px}
+  .readmore .arw{transition:transform .2s ease}
+  .card:hover .readmore .arw{transform:translateX(4px)}
+  .card.is-top .card-inner{background:radial-gradient(120% 80% at 50% -10%, rgba(235,198,106,.28), transparent 55%),linear-gradient(180deg,#1a3a24,#0c2016 80%)}
+  .crown{position:absolute;top:12px;left:50%;transform:translateX(-50%);font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:.6rem;font-weight:700;color:#0b1c15;background:linear-gradient(180deg,var(--gold-2),var(--gold));padding:3px 10px;border-radius:999px;white-space:nowrap;z-index:3}
+  .card.is-top{background:linear-gradient(160deg,var(--gold),rgba(235,198,106,.25) 45%,rgba(22,58,44,.6))}
+  .toggle{display:inline-flex;gap:4px;margin-top:20px;padding:5px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.02)}
+  .toggle button{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.13em;font-size:.76rem;font-weight:600;color:var(--mist);background:transparent;border:0;padding:9px 18px;border-radius:999px;cursor:pointer;transition:color .2s ease,background .2s ease}
+  .toggle button[aria-pressed="true"]{color:#0b1c15;background:linear-gradient(180deg,var(--gold-2),var(--gold))}
+  .toggle.icon button[aria-pressed="true"]{background:linear-gradient(180deg,#f2f6fa,#c3d0dc)}
+  .toggle button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .card.is-icon{background:linear-gradient(160deg,rgba(222,232,240,.6),rgba(150,172,192,.12) 44%,rgba(22,58,44,.55))}
+  .card.is-icon .card-inner{background:radial-gradient(120% 80% at 50% -10%, rgba(214,228,240,.17), transparent 55%),linear-gradient(180deg,#15302a,#0b1c18 82%)}
+  .card.is-icon .ovr .num{background:linear-gradient(180deg,#ffffff,#cdd8e2 55%,#8a99a8);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .card.is-icon .ovr .pos,.card.is-icon .meta b,.card.is-icon .readmore{color:#c8d5df}
+  .card.is-icon .mono span{text-shadow:0 0 32px rgba(200,220,236,.42)}
+  .crown.icon{background:linear-gradient(180deg,#f4f8fb,#c3d0dc);color:#0b1c15}
+  .backdrop.icon .modal{border-color:rgba(200,220,236,.5)}
+  .backdrop.icon .m-badge{border-color:rgba(200,220,236,.45);background:linear-gradient(180deg,rgba(214,228,240,.22),rgba(11,28,21,.6))}
+  .backdrop.icon .m-badge .n,.backdrop.icon .m-meta b{color:#d3e0ea}
+  .backdrop{position:fixed;inset:0;background:rgba(4,10,7,.78);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease}
+  .backdrop.open{opacity:1;visibility:visible}
+  .modal{width:min(640px,100%);max-height:90vh;overflow-y:auto;border-radius:20px;background:linear-gradient(180deg,#123326,#0a1912);border:1px solid rgba(235,198,106,.4);box-shadow:0 30px 80px -20px rgba(0,0,0,.9);transform:translateY(16px) scale(.98);transition:transform .25s ease}
+  .backdrop.open .modal{transform:none}
+  .modal-head{display:flex;gap:18px;align-items:center;padding:22px 22px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:linear-gradient(180deg,#123326,#102a20)}
+  .m-badge{flex:none;width:66px;height:66px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(235,198,106,.22),rgba(11,28,21,.6));border:1px solid rgba(235,198,106,.4)}
+  .m-badge .n{font-family:'Oswald',sans-serif;font-weight:700;font-size:1.7rem;color:var(--gold)}
+  .m-badge .p{font-family:'Oswald',sans-serif;font-size:.58rem;letter-spacing:.14em;color:var(--mist)}
+  .m-title{flex:1;min-width:0}
+  .m-title h3{font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:1.7rem;line-height:1;font-weight:700}
+  .m-title .m-meta{color:var(--mist);font-size:.85rem;margin-top:4px}
+  .m-title .m-meta b{color:var(--gold)}
+  .close{flex:none;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--chalk);font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .18s ease}
+  .close:hover,.close:focus-visible{background:rgba(235,198,106,.16);outline:none;border-color:var(--gold)}
+  .modal-body{padding:22px}
+  .m-sec{margin-bottom:22px}
+  .m-sec:last-child{margin-bottom:4px}
+  .m-sec h4{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--teal);font-weight:600;margin-bottom:9px;display:flex;align-items:center;gap:10px}
+  .m-sec h4::after{content:"";flex:1;height:1px;background:var(--line)}
+  .m-sec p{color:#d6e2db;font-size:.98rem}
+  .honours{list-style:none;display:grid;gap:8px}
+  .honours li{position:relative;padding-left:22px;color:#d6e2db;font-size:.96rem}
+  .honours li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+  .why{border-left:3px solid var(--gold);padding:2px 0 2px 16px;color:#e7eee9;font-size:1rem}
+  footer{padding:56px 0 70px;margin-top:34px;border-top:1px solid var(--line)}
+  footer h4{font-family:'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.14em;font-size:.82rem;color:var(--gold);margin-bottom:14px}
+  .hm{color:var(--mist);font-size:.96rem;max-width:660px}
+  .hm b{color:var(--chalk);font-weight:600}
+  .disclaimer{margin-top:22px;color:#6f8478;font-size:.82rem;max-width:660px}
+  @media(max-width:760px){.explain-grid{grid-template-columns:1fr}.hero{padding:56px 0 34px}}
+  @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.card:hover{transform:none}.card-inner::after{display:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-lines" aria-hidden="true"></div>
+  <div class="ghost6" aria-hidden="true">6</div>
+  <div class="wrap hero-inner">
+    <span class="eyebrow">The No.6 · Ranked July 2026</span>
+    <h1>The <span class="accent">Engine<br>Room</span></h1>
+    <p class="lede">The best defensive midfielders on the planet right now — plus the 10 greatest of all time. The players who do the hard work so everyone else looks good.</p>
+    <div class="chips">
+      <span class="chip">Now <b>+ all-time</b></span>
+      <span class="chip">20 <b>rating cards</b></span>
+      <span class="chip">Legends <b>as icons</b></span>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="wrap explain">
+    <div class="explain-head">So… what even is a CDM?</div>
+    <div class="explain-grid">
+      <div class="ex-card"><div class="ex-num">01</div><h3>Guard the fort</h3><p>A CDM (central defensive midfielder, aka the "number 6") sits just in front of the defenders and blocks the other team's attacks before they get dangerous.</p></div>
+      <div class="ex-card"><div class="ex-num">02</div><h3>Win it back</h3><p>They're the ball-winners — tackling, intercepting and reading where the danger is. Some get nicknamed "the destroyer" for a reason.</p></div>
+      <div class="ex-card"><div class="ex-num">03</div><h3>Start the attack</h3><p>Once they've got the ball, they pass it to the flair players. The best ones control the whole speed of the game from deep.</p></div>
+    </div>
+    <p class="explain-note">Here's the trick: <b>the best CDMs are the ones you barely notice.</b> No highlight-reel goals, just quietly running the game. That's exactly why they're so good — and so underrated.</p>
+  </section>
+  <section class="wrap rank-head">
+    <span class="eyebrow">The Ranking</span>
+    <h2 id="rank-h2">The Top 10, Card by Card</h2>
+    <p id="rank-p">Tap any card to see their biggest trophies, what they're famous for, and why they made the list.</p>
+    <div class="toggle" id="toggle" role="group" aria-label="Choose which ranking to view">
+      <button id="tab-now" type="button" aria-pressed="true">Right Now</button>
+      <button id="tab-icons" type="button" aria-pressed="false">All-Time Icons</button>
+    </div>
+  </section>
+  <section class="wrap"><div class="grid" id="grid"></div></section>
+  <footer class="wrap">
+    <h4 id="foot-title">Just missed the cut</h4>
+    <p class="hm" id="foot-text"><b>João Neves</b> (PSG) and <b>Federico Valverde</b> (Real Madrid) are brilliant but run around more like all-action midfielders than pure holders. <b>Bruno Guimarães</b> (Newcastle) leans box-to-box, and <b>João Palhinha</b>, <b>Amadou Onana</b> and <b>Aleksandar Pavlović</b> are top-class old-school destroyers knocking on the door.</p>
+    <p class="disclaimer">The overall ratings and stats on these cards are our own FIFA-style call, made for fun — not official EA SPORTS numbers. "Right Now" reflects current form around the 2026 World Cup; the all-time icons are rated at their legendary peak. All trophies listed are real.</p>
+  </footer>
+</main>
+<div class="backdrop" id="backdrop" role="dialog" aria-modal="true" aria-labelledby="m-name" aria-hidden="true">
+  <div class="modal" id="modal">
+    <div class="modal-head">
+      <div class="m-badge"><span class="n" id="m-num">1</span><span class="p" id="m-ovr">91</span></div>
+      <div class="m-title"><h3 id="m-name">Player</h3><div class="m-meta" id="m-meta">CDM</div></div>
+      <button class="close" id="close" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="m-sec"><h4>What he's known for</h4><p id="m-known"></p></div>
+      <div class="m-sec"><h4>Major honours</h4><ul class="honours" id="m-honours"></ul></div>
+      <div class="m-sec"><h4 id="m-whytitle">Why he's here</h4><p class="why" id="m-why"></p></div>
+    </div>
+  </div>
+</div>
+<script>
+const currentPlayers=[{rank:1,ovr:91,name:"Rodri",mono:"R",nation:"ESP",club:"Man City",stats:{PAC:62,SHO:78,PAS:88,DRI:82,DEF:87,PHY:85},tag:"“Controls the entire game from deep.”",known:"The gold standard of holding midfielders. Rodri barely sprints because he’s always already in the right spot — reading danger, shielding the defence, and setting the speed of the game with his passing. Rivals say you don’t even notice him until you realise he’s run the whole match.",honours:["Ballon d’Or winner (2024) — best player in the world","Champions League 2023 (scored the winning goal in the final)","Euro 2024 champion with Spain","4 Premier League titles in a row with Man City","Champions League Player of the Season 2023"],why:"Even after a serious knee injury, he came back and anchored Spain through the 2026 World Cup with clean sheet after clean sheet. Nobody plays the position better.",whyTitle:"Why he’s No.1"},{rank:2,ovr:89,name:"Vitinha",mono:"V",nation:"POR",club:"PSG",stats:{PAC:78,SHO:80,PAS:88,DRI:89,DEF:78,PHY:72},tag:"“Basically never loses the ball.”",known:"The ‘midfielder’s midfielder’ — other pros love watching him. He glides out of tight spaces, keeps the ball on a string, and sets PSG’s rhythm. Small and quick, he’s a modern deep playmaker who can also pop up with big goals.",honours:["Champions League winner with PSG (2025)","Multiple Ligue 1 titles","Champions League hat-trick vs Tottenham","Key midfielder for Portugal"],why:"He was the heartbeat of the PSG team that conquered Europe. If control and passing are what you want from a 6, he’s the best on earth right now.",whyTitle:"Why he’s here"},{rank:3,ovr:88,name:"Caicedo",mono:"C",nation:"ECU",club:"Chelsea",stats:{PAC:82,SHO:72,PAS:82,DRI:84,DEF:87,PHY:86},tag:"“Wins the ball absolutely everywhere.”",known:"An engine with a motor that never stops. Caicedo chases every lost cause, breaks up attacks, and covers so much ground it lets Chelsea’s creative players take risks. Once the most expensive signing in British history — and now proving worth it.",honours:["UEFA Conference League winner (2025)","FIFA Club World Cup winner (2025)","Record British transfer fee (~£115m)","Midfield anchor for Ecuador"],why:"The best pure ball-winner in the game. He does the dirty work at an elite level and still has the odd screamer in him.",whyTitle:"Why he’s here"},{rank:4,ovr:87,name:"Tchouaméni",mono:"T",nation:"FRA",club:"Real Madrid",stats:{PAC:76,SHO:68,PAS:83,DRI:78,DEF:87,PHY:87},tag:"“The next Makélélé.”",known:"Big, strong and calm. He shields the ball with his body, wins duels, and can even fill in as a centre-back when Madrid need him. Compared to the legendary Claude Makélélé — the man the position is basically named after.",honours:["Champions League & La Liga titles with Real Madrid","World Cup 2022 finalist with France","One of France’s most important midfielders"],why:"When he plays his real position, few holding mids are more complete — power, positioning and passing all in one.",whyTitle:"Why he’s here"},{rank:5,ovr:86,name:"Gravenberch",mono:"G",nation:"NED",club:"Liverpool",stats:{PAC:80,SHO:70,PAS:83,DRI:87,DEF:82,PHY:82},tag:"“Glides straight through the press.”",known:"The big surprise. Moved back to the number 6 role and completely transformed — long legs carrying the ball past pressure, covering space, and starting Liverpool’s attacks. Makes hard things look smooth.",honours:["Premier League champion with Liverpool (2024–25)","Netherlands international","Breakout season as a converted holding midfielder"],why:"He went from squad player to one of the first names on the team sheet for the champions of England. That glow-up earns his spot.",whyTitle:"Why he’s here"},{rank:6,ovr:86,name:"Zubimendi",mono:"Z",nation:"ESP",club:"Arsenal",stats:{PAC:66,SHO:66,PAS:86,DRI:81,DEF:85,PHY:78},tag:"“Always in the perfect spot.”",known:"The calm one. Zubimendi barely wastes a pass and always seems to be standing exactly where the ball is about to arrive. Pure positioning and game intelligence — some fans argue he’s the best positional 6 alive.",honours:["Euro 2024 champion with Spain","Big-money move to Arsenal","Long courted by Europe’s biggest clubs"],why:"A brand-new challenge in the Premier League for a player whose reading of the game is already world-class.",whyTitle:"Why he’s here"},{rank:7,ovr:88,name:"Rice",mono:"R",nation:"ENG",club:"Arsenal",stats:{PAC:78,SHO:78,PAS:84,DRI:83,DEF:86,PHY:88},tag:"“A two-way machine.”",known:"Tackles like a defender, drives forward like an attacker, and is a genuine threat from free kicks and corners. A born leader for club and country. These days he plays a bit further forward, but he’s a monster wherever he lines up.",honours:["Conference League winner with West Ham (2023)","Record British transfer (~£105m to Arsenal)","England vice-captain and key player"],why:"One of the most complete midfielders in the world. He’s edging toward a box-to-box role, which is the only reason he isn’t higher.",whyTitle:"Why he’s here"},{rank:8,ovr:86,name:"Çalhanoğlu",mono:"Ç",nation:"TUR",club:"Inter",stats:{PAC:62,SHO:84,PAS:87,DRI:82,DEF:75,PHY:74},tag:"“A wand of a right foot.”",known:"Started as an attacker and dropped deeper into midfield — without losing his rockets. He dictates the tempo from deep and can score screamers, free kicks and penalties. Give him space 30 yards out and you’re in trouble.",honours:["Serie A champion with Inter","Two-time Champions League finalist","Captain and star man for Turkey"],why:"Proof that a 6 doesn’t have to be a destroyer — he controls games with passing and adds goals almost no other holding mid can.",whyTitle:"Why he’s here"},{rank:9,ovr:82,name:"Wharton",mono:"W",nation:"ENG",club:"Crystal Palace",stats:{PAC:64,SHO:66,PAS:85,DRI:82,DEF:80,PHY:74},tag:"“The one to watch.”",known:"The rising star. Elite with both feet, he can ping a long ball or slice a defence open with a short one, and his game intelligence is way beyond his age. Already wanted by some of the biggest clubs in the world.",honours:["FA Cup winner with Crystal Palace (2025) — the club’s first major trophy","Rising England international","Heavy transfer interest from top clubs"],why:"The youngest name here and the biggest future. He’s this good already — imagine him in a few years.",whyTitle:"Why he’s here"},{rank:10,ovr:85,name:"Camavinga",mono:"C",nation:"FRA",club:"Real Madrid",stats:{PAC:84,SHO:68,PAS:80,DRI:86,DEF:83,PHY:82},tag:"“Nicknamed ‘Tacklevinga’.”",known:"All-action and springy, with telescopic legs that reach tackles nobody else gets near. Fast, brave and hard to dribble past. He’s so versatile Madrid sometimes even play him at left-back.",honours:["Multiple Champions League & La Liga titles with Real Madrid","One of the youngest to win big at Madrid","France international since a teenager"],why:"Injuries and being shuffled around the pitch have hidden how good he is — but on his day, almost nobody gets past him.",whyTitle:"Why he’s here"}];
+const iconPlayers=[{rank:1,ovr:90,name:"Makélélé",mono:"M",nation:"FRA",club:"Madrid · Chelsea",stats:{PAC:74,SHO:55,PAS:80,DRI:78,DEF:90,PHY:84},tag:"“The position is named after him.”",known:"The original shield. Makélélé didn’t score goals or show off — he read danger, won the ball cleanly, and handed it to the stars. He did it so well that the whole holding role is nicknamed ‘the Makélélé role’.",honours:["2× Champions League with Real Madrid","Premier League titles with Chelsea","La Liga champion","France international"],why:"When Real Madrid sold him, their entire midfield fell apart — the clearest proof ever that this ‘invisible’ job is priceless.",whyTitle:"Why he’s No.1"},{rank:2,ovr:90,name:"Busquets",mono:"B",nation:"ESP",club:"Barcelona",stats:{PAC:55,SHO:62,PAS:88,DRI:84,DEF:85,PHY:76},tag:"“Watch him and you see the whole game.”",known:"The thinking man’s midfielder. Busquets almost never sprinted and almost never got caught out, because his brain was years ahead of everyone. He was the metronome that kept the greatest club team ever ticking.",honours:["World Cup 2010 winner with Spain","Euro 2012 champion","Multiple Champions Leagues & La Liga titles with Barcelona"],why:"He set the tempo of Guardiola’s legendary Barça and a World-Cup-winning Spain — all with his head, not his legs.",whyTitle:"Why he’s here"},{rank:3,ovr:91,name:"Pirlo",mono:"P",nation:"ITA",club:"Milan · Juventus",stats:{PAC:58,SHO:84,PAS:93,DRI:84,DEF:62,PHY:66},tag:"“The deep-lying maestro.”",known:"The ‘regista’. Pirlo dropped deep, collected the ball off his defenders, and sprayed passes all over the pitch with vision few have ever matched. More conductor than destroyer — and a free-kick wizard.",honours:["World Cup 2006 winner with Italy","2× Champions League with AC Milan","Multiple Serie A titles with Milan and Juventus"],why:"He reinvented what a deep midfielder could be — running entire games with passing instead of tackling.",whyTitle:"Why he’s here"},{rank:4,ovr:92,name:"Matthäus",mono:"M",nation:"GER",club:"Bayern · Inter",stats:{PAC:78,SHO:86,PAS:86,DRI:84,DEF:84,PHY:86},tag:"“The most complete of them all.”",known:"Tackling, running, goals, leadership — Matthäus did everything. He could sit and destroy or storm box-to-box, and he captained his country to the very top of the world.",honours:["World Cup 1990 winner & captain with West Germany","Ballon d’Or winner (1990)","First-ever FIFA World Player of the Year (1991)","League titles in Germany and Italy"],why:"No holding midfielder has ever combined destroying, driving and leading at such a high level.",whyTitle:"Why he’s here"},{rank:5,ovr:88,name:"Redondo",mono:"R",nation:"ARG",club:"Real Madrid",stats:{PAC:72,SHO:60,PAS:85,DRI:87,DEF:84,PHY:80},tag:"“Elegance in the destroyer’s shirt.”",known:"The coolest man in midfield. Redondo shielded the ball like no one else — his cheeky backheel nutmeg against Nesta is one of the most replayed skills ever — all while reading the game beautifully.",honours:["2× Champions League with Real Madrid","La Liga champion","Argentina international"],why:"Proof that a holding midfielder could be graceful and world-class at the very same time.",whyTitle:"Why he’s here"},{rank:6,ovr:89,name:"Roy Keane",mono:"K",nation:"IRL",club:"Man United",stats:{PAC:74,SHO:78,PAS:80,DRI:76,DEF:87,PHY:90},tag:"“Pure will and leadership.”",known:"The ultimate captain. Keane paired a huge engine with steel and a fierce winning mentality that dragged his teammates up to his level. When United needed hauling through a game, he did it himself.",honours:["7 Premier League titles with Man United","Champions League 1999","Multiple FA Cups"],why:"His one-man performance in the 1999 European semi-final is still the gold standard for a midfield display.",whyTitle:"Why he’s here"},{rank:7,ovr:89,name:"Vieira",mono:"V",nation:"FRA",club:"Arsenal",stats:{PAC:78,SHO:74,PAS:80,DRI:80,DEF:87,PHY:91},tag:"“Physical dominance personified.”",known:"Long-legged and unstoppable, Vieira tackled, covered acres of grass, and could carry the ball 40 yards straight through a team. He was the engine of Arsenal’s famous unbeaten side.",honours:["World Cup 1998 & Euro 2000 winner with France","Arsenal ‘Invincibles’ — unbeaten Premier League season (2003–04)","Multiple Premier League & FA Cup titles"],why:"He powered an entire unbeaten league season and owned one of football’s greatest rivalries against Roy Keane.",whyTitle:"Why he’s here"},{rank:8,ovr:89,name:"Rijkaard",mono:"R",nation:"NED",club:"Ajax · Milan",stats:{PAC:76,SHO:78,PAS:82,DRI:82,DEF:87,PHY:86},tag:"“Quietly does everything.”",known:"One of the most complete footballers ever. Rijkaard could play centre-back or holding midfield without blinking, was elegant on the ball, and made hard things look routine for two legendary teams.",honours:["Euro 1988 winner with the Netherlands","2× European Cup with AC Milan","Champions League with Ajax (1995)"],why:"Underrated only because he made it look so easy — a true all-rounder at the base of great sides.",whyTitle:"Why he’s here"},{rank:9,ovr:87,name:"Mascherano",mono:"M",nation:"ARG",club:"Liverpool · Barça",stats:{PAC:72,SHO:55,PAS:78,DRI:72,DEF:88,PHY:84},tag:"“The pure warrior.”",known:"All heart and aggression. Even after switching from centre-back, Mascherano was relentless in midfield — anticipating danger, flying into challenges, and lifting everyone around him with his competitive edge.",honours:["Multiple Champions Leagues & La Liga titles with Barcelona","World Cup 2014 finalist with Argentina","2× Olympic gold medallist"],why:"Few players have ever brought this much fight and will to the holding role.",whyTitle:"Why he’s here"},{rank:10,ovr:90,name:"Kanté",mono:"K",nation:"FRA",club:"Leicester · Chelsea",stats:{PAC:82,SHO:66,PAS:80,DRI:83,DEF:90,PHY:82},tag:"“70% water, the rest is Kanté.”",known:"The nicest man in football and a total menace to play against. Kanté covers so much ground and wins the ball so often that teammates joke he must be twins. Humble off the pitch, unstoppable on it.",honours:["World Cup 2018 winner with France","Back-to-back Premier League titles with Leicester (2016) and Chelsea (2017)","Champions League 2021 (star of the final)"],why:"He rewrote what people thought a ball-winner could do — and won titles everywhere he went.",whyTitle:"Why he’s here"}];
+const datasets={now:currentPlayers,icons:iconPlayers};
+const order=["PAC","SHO","PAS","DRI","DEF","PHY"];
+const grid=document.getElementById('grid');
+const heads={now:{h2:"The Top 10, Card by Card",p:"Tap any card to see their biggest trophies, what they're famous for, and why they made the list.",footTitle:"Just missed the cut",footText:'<b>João Neves</b> (PSG) and <b>Federico Valverde</b> (Real Madrid) are brilliant but run around more like all-action midfielders than pure holders. <b>Bruno Guimarães</b> (Newcastle) leans box-to-box, and <b>João Palhinha</b>, <b>Amadou Onana</b> and <b>Aleksandar Pavlović</b> are top-class old-school destroyers knocking on the door.'},icons:{h2:"The 10 Greatest of All Time",p:"The legends who defined the number 6 — tap a card to relive why they were untouchable.",footTitle:"Legends who just missed",footText:'<b>Xabi Alonso</b> and <b>Bastian Schweinsteiger</b> were deep generals with incredible passing range. <b>Dunga</b> captained Brazil from the base of midfield, <b>Michael Essien</b> had freakish power, and <b>Edgar Davids</b> and <b>Gennaro Gattuso</b> brought pure fire.'}};
+function render(type){const data=datasets[type];const isIcon=type==='icons';grid.innerHTML='';data.forEach(p=>{const btn=document.createElement('button');btn.type='button';btn.className='card'+(isIcon?' is-icon':(p.rank===1?' is-top':''));btn.setAttribute('aria-label',`${p.name}, ranked number ${p.rank}. Open details.`);const statHTML=order.map(k=>{const v=p.stats[k];return`<div class="stat"><span class="k">${k}</span><span class="v${v>=85?' hi':''}">${v}</span></div>`;}).join('');let pill='';if(isIcon){pill=`<span class="crown icon">${p.rank===1?'No.1 · Greatest ever':'Icon'}</span>`;}else if(p.rank===1){pill='<span class="crown">No.1 · Best in the world</span>';}btn.innerHTML=`<div class="card-inner">${pill}<div class="card-top"><span class="rank">#${p.rank}</span><span class="ovr"><span class="num">${p.ovr}</span><span class="pos">CDM</span></span></div><div class="mono"><span>${p.mono}</span></div><div class="name">${p.name}</div><div class="meta"><b>${p.nation}</b> · ${p.club}</div><div class="stats">${statHTML}</div><div class="tagline">${p.tag}</div><div class="readmore">Read more <span class="arw">→</span></div></div>`;btn.addEventListener('click',()=>openModal(p,type));grid.appendChild(btn);});document.getElementById('rank-h2').textContent=heads[type].h2;document.getElementById('rank-p').textContent=heads[type].p;document.getElementById('foot-title').textContent=heads[type].footTitle;document.getElementById('foot-text').innerHTML=heads[type].footText;}
+const backdrop=document.getElementById('backdrop');let lastFocused=null;
+function openModal(p,type){lastFocused=document.activeElement;backdrop.classList.toggle('icon',type==='icons');const kind=type==='icons'?'Icon':'CDM';document.getElementById('m-num').textContent=p.rank;document.getElementById('m-ovr').textContent=p.ovr;document.getElementById('m-name').textContent=p.name;document.getElementById('m-meta').innerHTML=`#${p.rank} · ${kind} · <b>${p.ovr} OVR</b> · ${p.nation} · ${p.club}`;document.getElementById('m-known').textContent=p.known;document.getElementById('m-why').textContent=p.why;document.getElementById('m-whytitle').textContent=p.whyTitle;document.getElementById('m-honours').innerHTML=p.honours.map(h=>`<li>${h}</li>`).join('');backdrop.classList.add('open');backdrop.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';document.getElementById('close').focus();}
+function closeModal(){backdrop.classList.remove('open');backdrop.setAttribute('aria-hidden','true');document.body.style.overflow='';if(lastFocused)lastFocused.focus();}
+document.getElementById('close').addEventListener('click',closeModal);backdrop.addEventListener('click',e=>{if(e.target===backdrop)closeModal();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&backdrop.classList.contains('open'))closeModal();});
+const tabNow=document.getElementById('tab-now');const tabIcons=document.getElementById('tab-icons');const toggleEl=document.getElementById('toggle');
+function setMode(type){const isIcons=type==='icons';tabNow.setAttribute('aria-pressed',String(!isIcons));tabIcons.setAttribute('aria-pressed',String(isIcons));toggleEl.classList.toggle('icon',isIcons);render(type);}
+tabNow.addEventListener('click',()=>setMode('now'));tabIcons.addEventListener('click',()=>setMode('icons'));render('now');
+</script>
+</body>
+</html>
